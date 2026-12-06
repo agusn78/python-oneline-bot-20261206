@@ -1,0 +1,1 @@
+print(__import__('collections').Counter(__import__('re').findall(r'" (\d{3}) ',open(0).read())).most_common(3))
